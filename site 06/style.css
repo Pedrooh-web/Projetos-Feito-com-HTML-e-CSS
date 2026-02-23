@@ -1,0 +1,111 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    background-color: #fdfbf7; 
+    color: #4a4238;
+    font-family: 'Segoe UI', Roboto, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+
+.header-clean {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+
+.header-clean h1 {
+    font-size: 2.5rem;
+    color: #2c5e2e;
+    font-weight: 300;
+}
+
+
+.header-clean h1 span {
+    font-weight: 800;
+    color: #d35400;
+}
+
+
+.header-clean p {
+    color: #888;
+    margin-top: 10px;
+    font-style: italic;
+}
+
+
+.card-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding: 0 20px 80px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+.food-card {
+    background: #fff;
+    width: 320px;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.food-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 45px rgba(0,0,0,0.1);
+}
+
+
+.image-placeholder {
+    height: 200px;
+    background-size: cover;
+    background-position: center;
+}
+
+
+.bg-feijoada { background-image: url('Feijoada.jpg'); }
+.bg-acaraje { background-image: url('Acarajé.jpg'); }
+.bg-paodequeijo { background-image: url('Pão\ de\ queijo.jpg'); }
+
+
+.card-content {
+    padding: 25px;
+}
+
+.tag {
+    background: #f0f7f0;
+    color: #2c5e2e;
+    padding: 4px 12px;
+    border-radius: 50px;
+    font-size: 0.75rem;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.card-content h2 {
+    margin: 15px 0 10px 0;
+    color: #333;
+}
+
+.card-content p {
+    font-size: 0.95rem;
+    color: #666;
+}
+
+
+.footer-simple {
+    text-align: center;
+    padding: 40px;
+    border-top: 1px solid #eee;
+    font-size: 0.85rem;
+    color: #aaa;
+}
